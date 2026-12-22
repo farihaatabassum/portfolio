@@ -15,7 +15,7 @@ const DATA = {
     ["X","https://x.com/FarihaT32939656"],
     ["Instagram","https://www.instagram.com/fariha.tabassum_ahmed/"],
     ["Facebook","https://www.facebook.com/farihatabasssummahi"],
-    ["Google Site","https://sites.google.com/diu.edu.bd/ahmedfariha"]
+    
   ],
   // The pipeline: click a stage to see its focus.
   stages: {
